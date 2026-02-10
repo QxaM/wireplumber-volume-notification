@@ -1,0 +1,16 @@
+#! /bin/bash
+
+if ! [ -x "$(command -v wpctl)" ]; then
+  echo 'Sorry `wpctl` is not installed on the system'
+  exit 1
+fi
+
+if ! [ -x "$(command -v bc)" ]; then
+  echo 'Sorry `wpctl` is not installed on the system'
+  exit 1
+fi
+
+volume=$(wpctl get-volume @DEFAULT_AUDIO_SINK@ | awk '{print $2}')
+volume=$(echo "( $volume * 100 ) / 1" | bc)
+
+notify-send -t 1000 -a wpvol -h string:x-canonical-private-syncrhonous:volume -h int:value:$volume "Volume: ${volume}%"
