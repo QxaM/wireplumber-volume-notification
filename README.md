@@ -12,8 +12,8 @@ This is a simple utility for sending notifications with currently set volume. Us
 
 ## Installation
 
-1. Save wpvol in PATH or run install.sh to do it automatically. 
-2. Bind wpvol to volume setting binding in your window compositor - as shown above
+1. Save `wpvol` in PATH or run install.sh to do it automatically. 
+2. Bind `wpvol` to volume setting binding in your window compositor - as shown above
 3. Add any additional notification daemon - [as shown here for mako](https://github.com/emersion/mako/wiki/Volume-change-notification)
 ## Example
 
